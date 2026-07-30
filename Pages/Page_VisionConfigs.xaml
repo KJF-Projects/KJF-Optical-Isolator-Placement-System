@@ -1,0 +1,6 @@
+﻿<Page x:Class="KJF_Xiaoman2.Pages.Page_VisionConfig"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="视觉配置">
+    <Grid Background="#888888"/>
+</Page>
